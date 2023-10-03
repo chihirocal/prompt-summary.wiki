@@ -2,25 +2,25 @@
 
 ## 第1回
 AIと人間の脳の類似性、AIのクリエイティブな応用、英語の重要性、セキュリティと合法性の問題、無料版の制約、及び特定のツールやサービスの利用方法について学びました。AIは人間の脳に似たパターン学習能力を持ち、クリエイティブなタスクもこなせますが、利用には英語の理解やセキュリティリスクの管理が必要です。また、特定のツールやサービスは便利でありながら、無料版には制約があります。ウェブ上での公開や共有、ロゴ作成など、具体的なデモンストレーションを通して具体化されました。さらに、名前やブランドの重要性も触れられ、その価値の影響が強調されました。
-[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/01-transcription.md)
+<br>[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/01-transcription.md)
 
 ## 第2回
 AIとオブジェクト指向の概念を中心に、AIのキャラクター生成、属性設定、戦略生成、およびバトルのプロセスについて説明しています。また、文書はAIの抽象化と具象化のバランス、ユーザーの役割とインタラクション、AIの内部での人間のコピー生成、ネットワークと環境の重要性についても触れています。更に、講師は、GitHubの使用、プロジェクト管理、リポジトリの作成、およびマークダウン形式について詳細に説明しています。これにより、ユーザーはプロジェクトを共有し、開発することができます。また、英語の使用は、国際的なコミュニケーションを円滑に行うために強調されています。
-[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/02-transcription.md)
+<br>[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/02-transcription.md)
 
 ## 第3回
 ChatGPTの実践的な利用と実装、特に企業向けのウェブサイト構築に焦点を当てています。マークダウン形式の理解と利用、プロンプトの生成ツール、カスタムインストラクションの設定の重要性が強調されています。また、オンライン授業の実施、ボイスコントロールの利用、およびChatGPTのパーソナリティ設定についても触れられています。さらに、ChatGPTをウェブサイトに組み込む方法、SEOとAIの関係、チャットボットの構築と公開、およびコストと利便性についても言及されています。全体として、ChatGPTの多様な応用とその実装方法についての包括的なガイドを提供しており、ユーザーがより効果的にChatGPTを利用するための参考となるでしょう。
-[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/03-transcription.md)
+<br>[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/03-transcription.md)
 
 ## 第4回
 ChatGPTを用いたコンテンツ生成とマネタイズの実践的な応用が詳細に解説されています。ChatGPTとプラグインを活用し、オリジナルのデザインや映像を効率的に生成できるため、これをYouTubeなどで公開することで広告収益の可能性が開かれます。プラグインの利用とカスタマイズも大きなテーマとして取り上げられ、これによりChatGPTの機能を拡張し、多様なタスクを自動化できることが紹介されています。利用者はニーズに合わせてプラグインを選択し、設定を調整することで、ChatGPTを最適化できます。
-[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/04-transcription.md)
+<br>[文字起こしと要約](https://github.com/chihirocal/prompt-summary/blob/main/04-transcription.md)
 
 ## 第5回
-文字起こしと要約 
+<br>文字起こしと要約 
 
 ## 第6回
-文字起こしと要約 
+<br>文字起こしと要約 
 
 # メモ
 ## 講座の要約作成方法
